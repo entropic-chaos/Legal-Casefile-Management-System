@@ -1,0 +1,2 @@
+The Legal Casefile Management System is a console-based Haskell application designed to manage legal case records stored persistently in a CSV file. The system supports multiple use cases including Create, Update, Delete, View and Report operations, as well as domain-specific financial calculations. The design emphasises functional programming principles such as immutability, strong typing,
+polymorphism, modularity, and controlled side effects via the IO monad, as required by the assignment specifications.
